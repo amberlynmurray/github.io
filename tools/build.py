@@ -178,6 +178,16 @@ about = f"""
 """
 write("about/index.html", page("About the series", about, path="about/"))
 
+# Thank-you page after signup (Kit form redirects here)
+thanks = f"""
+<h1>Check your email</h1>
+<p>Thanks for signing up. We just sent a confirmation email. Click the link in it to start getting new release notices. If you don't see it in a few minutes, check your spam or promotions folder.</p>
+<h2>While you wait</h2>
+<div class="grid">{''.join(card(b) for b in books[:4])}</div>
+<p><a class="btn" href="/catalog/">See all {len(books)} titles</a></p>
+"""
+write("thanks/index.html", page("Thanks for signing up", thanks, path="thanks/"))
+
 # 404, CNAME, sitemap
 write("404.html", page("Page not found", '<h1>Page not found</h1><p><a href="/catalog/">Go to the catalog</a></p>'))
 write("CNAME", site["domain"] + "\n")

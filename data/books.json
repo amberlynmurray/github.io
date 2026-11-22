@@ -46,5 +46,14 @@
    "blurb": "An elderly brother and sister on Prince Edward Island ask for an orphan boy to help on the farm. They get Anne Shirley instead."},
   {"slug": "northanger-abbey", "title": "Northanger Abbey", "author": "Jane Austen", "first_published": "1817", "published": "2026-11-08",
    "ebook": "B0HQW5VRW5", "paperback": "B0HQWHVF2F", "hardcover": "B0HQVX5LFG",
-   "blurb": "Catherine Morland has read too many Gothic novels, and a visit to the Tilney family's old abbey gives her imagination plenty to work with."}
+   "blurb": "Catherine Morland has read too many Gothic novels, and a visit to the Tilney family's old abbey gives her imagination plenty to work with."},
+  {"slug": "the-maltese-falcon", "title": "The Maltese Falcon", "author": "Dashiell Hammett", "first_published": "1930", "published": "2026-11-14",
+   "ebook": "B0HRRHKHX6", "paperback": "B0HRRNT26P", "hardcover": "B0HRRP24SR",
+   "blurb": "San Francisco detective Sam Spade takes a case from a nervous client, loses his partner to a bullet the same night, and lands among thieves chasing a jeweled statuette of a falcon."},
+  {"slug": "anthem", "title": "Anthem", "author": "Ayn Rand", "first_published": "1938", "published": "2026-11-18",
+   "ebook": "B0H2YCP46Z", "paperback": "B0HSBYJB35", "hardcover": "B0HSBXN5KQ",
+   "blurb": "In a future where the word \"I\" has been forgotten, a street sweeper named Equality 7-2521 finds a tunnel from an older age and rediscovers electric light."},
+  {"slug": "at-the-mountains-of-madness", "title": "At the Mountains of Madness", "author": "H. P. Lovecraft", "first_published": "1936", "published": "2026-11-21",
+   "ebook": "B0HSKWD1BS", "paperback": "B0HSKDKV14", "hardcover": "B0HSKTWBTW",
+   "blurb": "A university expedition to Antarctica finds the frozen remains of an ancient race, and two survivors fly over a vast stone city hidden behind the highest mountains on Earth."}
 ]

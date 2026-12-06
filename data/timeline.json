@@ -1,0 +1,453 @@
+{
+ "intro": "Father Ambrose Pell was born on February 12, 1887, and the series follows him through 1946. This timeline sets his world in order: major world events, the Pacific Northwest and the San Juan Islands, and the Episcopal Church. Each Father Pell novel is added here, with the season it covers, in the week it comes out.",
+ "categories": {
+  "world": "World",
+  "us": "United States",
+  "pnw": "Pacific Northwest and the islands",
+  "church": "The church",
+  "pell": "Father Pell books"
+ },
+ "events": [
+  {
+   "y": 1887,
+   "d": "",
+   "c": "us",
+   "t": "Congress passes the Interstate Commerce Act, the first federal law regulating the railroads."
+  },
+  {
+   "y": 1888,
+   "d": "",
+   "c": "church",
+   "t": "The Lambeth Conference adopts the Chicago-Lambeth Quadrilateral as the Anglican basis for Christian reunion."
+  },
+  {
+   "y": 1889,
+   "d": "June 6",
+   "c": "pnw",
+   "t": "The Great Seattle Fire destroys the city's business district."
+  },
+  {
+   "y": 1889,
+   "d": "November 11",
+   "c": "pnw",
+   "t": "Washington becomes the 42nd state."
+  },
+  {
+   "y": 1891,
+   "d": "May 19",
+   "c": "pnw",
+   "t": "Anacortes incorporates after its railroad boom collapses."
+  },
+  {
+   "y": 1891,
+   "d": "",
+   "c": "pnw",
+   "t": "Shaw Island's Little Red Schoolhouse is built, by the school district's date."
+  },
+  {
+   "y": 1892,
+   "d": "",
+   "c": "church",
+   "t": "General Convention approves a revised Book of Common Prayer and divides Washington into the Missionary Districts of Olympia and Spokane."
+  },
+  {
+   "y": 1893,
+   "d": "",
+   "c": "us",
+   "t": "The Panic of 1893 sets off a depression that lasts for years."
+  },
+  {
+   "y": 1895,
+   "d": "",
+   "c": "church",
+   "t": "The Rev. John William Dickson becomes vicar of Emmanuel Church, Eastsound, and holds evening services on Shaw Island until 1904."
+  },
+  {
+   "y": 1897,
+   "d": "July 17",
+   "c": "pnw",
+   "t": "The steamer Portland reaches Seattle with gold from the Klondike, and Seattle becomes the gateway to the gold rush."
+  },
+  {
+   "y": 1898,
+   "d": "",
+   "c": "us",
+   "t": "The Spanish-American War. The United States takes Puerto Rico, Guam and the Philippines and annexes Hawaii."
+  },
+  {
+   "y": 1898,
+   "d": "",
+   "c": "pnw",
+   "t": "Charles E. Peabody founds the Puget Sound Navigation Company, later the Black Ball Line. Eugene and Sadie Fowler open a store in their home on Shaw."
+  },
+  {
+   "y": 1901,
+   "d": "January 22",
+   "c": "world",
+   "t": "Queen Victoria dies after 63 years on the throne."
+  },
+  {
+   "y": 1901,
+   "d": "September",
+   "c": "us",
+   "t": "President William McKinley is shot in Buffalo and dies. Theodore Roosevelt becomes president."
+  },
+  {
+   "y": 1903,
+   "d": "December 17",
+   "c": "us",
+   "t": "The Wright brothers make the first powered airplane flights at Kitty Hawk, North Carolina.",
+   "img": "wright-flyer"
+  },
+  {
+   "y": 1904,
+   "d": "",
+   "c": "world",
+   "t": "The Russo-Japanese War begins. Japan's victory the next year shocks Europe."
+  },
+  {
+   "y": 1906,
+   "d": "April 18",
+   "c": "us",
+   "t": "An earthquake and fire destroy much of San Francisco.",
+   "img": "sf-1906"
+  },
+  {
+   "y": 1909,
+   "d": "",
+   "c": "pnw",
+   "t": "Seattle holds the Alaska-Yukon-Pacific Exposition. Friday Harbor incorporates."
+  },
+  {
+   "y": 1910,
+   "d": "September 14",
+   "c": "church",
+   "t": "The Missionary District of Olympia becomes the Diocese of Olympia, with Frederick W. Keator as its first bishop."
+  },
+  {
+   "y": 1912,
+   "d": "April 15",
+   "c": "world",
+   "t": "The Titanic sinks in the North Atlantic. More than 1,500 people die."
+  },
+  {
+   "y": 1914,
+   "d": "Summer",
+   "c": "world",
+   "t": "The First World War begins in Europe. The Panama Canal opens in August."
+  },
+  {
+   "y": 1917,
+   "d": "April 6",
+   "c": "us",
+   "t": "The United States declares war on Germany."
+  },
+  {
+   "y": 1917,
+   "d": "November",
+   "c": "world",
+   "t": "The Bolsheviks seize power in Russia."
+  },
+  {
+   "y": 1918,
+   "d": "July 17",
+   "c": "world",
+   "t": "Former Tsar Nicholas II and his family are murdered at Yekaterinburg."
+  },
+  {
+   "y": 1918,
+   "d": "September 29",
+   "c": "world",
+   "t": "American and Australian troops attack the Hindenburg Line at the St. Quentin Canal. New York's 27th Division goes in on the left.",
+   "img": "hindenburg-1918"
+  },
+  {
+   "y": 1918,
+   "d": "Autumn",
+   "c": "world",
+   "t": "The influenza pandemic peaks. It kills tens of millions worldwide."
+  },
+  {
+   "y": 1918,
+   "d": "November 11",
+   "c": "world",
+   "t": "The armistice ends the fighting of the First World War."
+  },
+  {
+   "y": 1919,
+   "d": "February 6 to 11",
+   "c": "pnw",
+   "t": "The Seattle General Strike shuts down the city for five days.",
+   "img": "seattle-strike-1919"
+  },
+  {
+   "y": 1919,
+   "d": "",
+   "c": "church",
+   "t": "General Convention creates the National Council and makes the office of Presiding Bishop elective."
+  },
+  {
+   "y": 1920,
+   "d": "January 17",
+   "c": "us",
+   "t": "National Prohibition takes effect. Rum-runners soon work the waters of the San Juans."
+  },
+  {
+   "y": 1920,
+   "d": "August",
+   "c": "us",
+   "t": "The Nineteenth Amendment gives women the vote nationwide."
+  },
+  {
+   "y": 1922,
+   "d": "April 26",
+   "c": "pnw",
+   "t": "Car ferry service opens from Anacortes through the San Juan Islands to Sidney, British Columbia."
+  },
+  {
+   "y": 1922,
+   "d": "",
+   "c": "world",
+   "t": "Mussolini takes power in Italy. The Soviet Union is formed."
+  },
+  {
+   "y": 1924,
+   "d": "",
+   "c": "us",
+   "t": "The Immigration Act of 1924 sets national quotas that shape who may enter the country."
+  },
+  {
+   "y": 1924,
+   "d": "",
+   "c": "pnw",
+   "t": "The Fowlers build the store and post office at the water's edge on Shaw, where it still stands."
+  },
+  {
+   "y": 1925,
+   "d": "May 15",
+   "c": "church",
+   "t": "S. Arthur Huston is consecrated Bishop of Olympia. He serves until 1947."
+  },
+  {
+   "y": 1926,
+   "d": "January 1",
+   "c": "church",
+   "t": "John Gardner Murray takes office as the first elected Presiding Bishop."
+  },
+  {
+   "y": 1927,
+   "d": "May",
+   "c": "world",
+   "t": "Charles Lindbergh flies alone from New York to Paris."
+  },
+  {
+   "y": 1928,
+   "d": "",
+   "c": "church",
+   "t": "General Convention approves a new Book of Common Prayer. It stays in use until 1979."
+  },
+  {
+   "y": 1929,
+   "d": "October",
+   "c": "us",
+   "t": "The stock market crashes, and the Great Depression begins.",
+   "img": "nyse-1929"
+  },
+  {
+   "y": 1930,
+   "d": "",
+   "c": "pnw",
+   "t": "The Black Ball Line begins ferry service to Shaw Island. St. Mark's Cathedral opens in Seattle."
+  },
+  {
+   "y": 1931,
+   "d": "",
+   "c": "pnw",
+   "t": "The ferry Rosario begins the run from Anacortes through the San Juans to Sidney. She holds it until 1941."
+  },
+  {
+   "y": 1931,
+   "d": "September",
+   "c": "world",
+   "t": "Japan seizes Manchuria after the Mukden Incident."
+  },
+  {
+   "y": 1932,
+   "d": "November",
+   "c": "us",
+   "t": "Franklin D. Roosevelt is elected president. Washington voters repeal the state's liquor laws by Initiative 61."
+  },
+  {
+   "y": 1933,
+   "d": "January 30",
+   "c": "world",
+   "t": "Adolf Hitler becomes chancellor of Germany."
+  },
+  {
+   "y": 1933,
+   "d": "March",
+   "c": "us",
+   "t": "Roosevelt takes office and launches the New Deal."
+  },
+  {
+   "y": 1933,
+   "d": "December 5",
+   "c": "us",
+   "t": "Prohibition ends with ratification of the Twenty-first Amendment."
+  },
+  {
+   "y": 1934,
+   "d": "May 9 to July 31",
+   "c": "pnw",
+   "t": "The West Coast waterfront strike closes ports from Seattle to San Diego. San Francisco's general strike follows in July.",
+   "img": "strike-1934"
+  },
+  {
+   "y": 1934,
+   "d": "",
+   "c": "pnw",
+   "t": "Washington outlaws fish traps."
+  },
+  {
+   "y": 1935,
+   "d": "",
+   "c": "pnw",
+   "t": "A 33-day strike stops every ferry on Puget Sound and leaves the Black Ball Line with a near monopoly. The streamlined ferry Kalakala enters service."
+  },
+  {
+   "y": 1936,
+   "d": "",
+   "c": "world",
+   "t": "The Spanish Civil War begins. Germany reoccupies the Rhineland."
+  },
+  {
+   "y": 1937,
+   "d": "",
+   "c": "world",
+   "t": "Japan invades China."
+  },
+  {
+   "y": 1938,
+   "d": "",
+   "c": "church",
+   "t": "Henry St. George Tucker becomes Presiding Bishop and leads the church through the war."
+  },
+  {
+   "y": 1938,
+   "d": "March and September",
+   "c": "world",
+   "t": "Germany annexes Austria, then takes the Sudetenland after the Munich Agreement."
+  },
+  {
+   "y": 1939,
+   "d": "September 1",
+   "c": "world",
+   "t": "Germany invades Poland. Britain and France declare war two days later."
+  },
+  {
+   "y": 1940,
+   "d": "November 7",
+   "c": "pnw",
+   "t": "The first Tacoma Narrows Bridge collapses in a windstorm four months after it opened."
+  },
+  {
+   "y": 1940,
+   "d": "",
+   "c": "church",
+   "t": "General Convention approves the Hymnal 1940."
+  },
+  {
+   "y": 1941,
+   "d": "",
+   "c": "church",
+   "t": "The bank forecloses on St. Mark's Cathedral in Seattle. It stays closed until 1944."
+  },
+  {
+   "y": 1941,
+   "d": "December 7",
+   "c": "us",
+   "t": "Japan attacks Pearl Harbor. The United States enters the Second World War.",
+   "img": "pearl-harbor"
+  },
+  {
+   "y": 1941,
+   "d": "March",
+   "c": "pnw",
+   "t": "Grand Coulee Dam on the Columbia River begins producing power."
+  },
+  {
+   "y": 1942,
+   "d": "February 19",
+   "c": "us",
+   "t": "Executive Order 9066 authorizes the removal of Japanese Americans from the West Coast."
+  },
+  {
+   "y": 1942,
+   "d": "Spring",
+   "c": "pnw",
+   "t": "Japanese American families from the Seattle area are held at Camp Harmony in Puyallup before being sent inland.",
+   "img": "camp-harmony"
+  },
+  {
+   "y": 1942,
+   "d": "",
+   "c": "pnw",
+   "t": "The Black Ball Line runs 452 sailings a day for war workers."
+  },
+  {
+   "y": 1944,
+   "d": "June 6",
+   "c": "world",
+   "t": "Allied forces land in Normandy."
+  },
+  {
+   "y": 1944,
+   "d": "",
+   "c": "church",
+   "t": "Bishop Huston negotiates the reopening of St. Mark's Cathedral. Tucker becomes the first full-time Presiding Bishop."
+  },
+  {
+   "y": 1945,
+   "d": "April 12",
+   "c": "us",
+   "t": "President Roosevelt dies. Harry S. Truman becomes president."
+  },
+  {
+   "y": 1945,
+   "d": "May 8",
+   "c": "world",
+   "t": "Germany surrenders."
+  },
+  {
+   "y": 1945,
+   "d": "August 6 and 9",
+   "c": "world",
+   "t": "Atomic bombs destroy Hiroshima and Nagasaki."
+  },
+  {
+   "y": 1945,
+   "d": "September 2",
+   "c": "world",
+   "t": "Japan signs the instrument of surrender aboard the USS Missouri in Tokyo Bay.",
+   "img": "surrender-1945"
+  },
+  {
+   "y": 1945,
+   "d": "October 24",
+   "c": "world",
+   "t": "The United Nations is founded."
+  },
+  {
+   "y": 1946,
+   "d": "March 5",
+   "c": "world",
+   "t": "Winston Churchill warns of an iron curtain across Europe."
+  },
+  {
+   "y": 1946,
+   "d": "",
+   "c": "church",
+   "t": "Henry Knox Sherrill is elected Presiding Bishop, to take office in 1947."
+  }
+ ]
+}

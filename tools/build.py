@@ -402,10 +402,58 @@ document.getElementById('af').addEventListener('change', function () {{
 """
 write("catalog/index.html", page("Classics Reimagined Catalog", catalog, path="catalog/")); built.append("catalog/")
 
+extras = J("data", "classics-extras.json")
+TAG = site.get("amazon_tag")
+DISCLOSE = '<p class="disclose">As an Amazon Associate I earn from qualifying purchases.</p>' if TAG else ""
+
+
+def md_block(text):
+    """Render the Amazon description text: '- ' lines become a list, other lines paragraphs."""
+    out, items = [], []
+    for line in [l.strip() for l in text.split("\n")]:
+        if line.startswith("- "):
+            items.append(f"<li>{e(line[2:])}</li>")
+            continue
+        if items:
+            out.append(f'<ul class="features">{"".join(items)}</ul>'); items = []
+        if line and line != "Read more":
+            out.append(f"<p>{e(line)}</p>")
+    if items:
+        out.append(f'<ul class="features">{"".join(items)}</ul>')
+    return "".join(out)
+
+
+def buy_buttons(b):
+    rel = ' rel="sponsored noopener"' if TAG else ' rel="noopener"'
+    return (f'<p class="buy"><a class="btn"{rel} href="{amazon(b["ebook"])}">Kindle eBook</a> '
+            f'<a class="btn"{rel} href="{amazon(b["paperback"])}">Paperback</a> '
+            f'<a class="btn"{rel} href="{amazon(b["hardcover"])}">Hardcover</a></p>{DISCLOSE}')
+
+
 for b in books:
+    x = extras.get(b["slug"], {})
     others = [o for o in books if o["author"] == b["author"] and o["slug"] != b["slug"]]
     more = others or [o for o in books if o["slug"] != b["slug"]][:4]
     more_h = "More by " + b["author"] if others else "More in the series"
+    if x.get("amazon_description"):
+        about = md_block(x["amazon_description"])
+    else:
+        inc = x.get("includes") or site["edition_features"]
+        about = (f"<p>{e(b['blurb'])}</p><p><strong>This modern English edition includes:</strong></p>"
+                 f'<ul class="features">{"".join(f"<li>{e(i)}</li>" for i in inc)}</ul>')
+    bio = "".join(f"<p>{e(p)}</p>" for p in x.get("bio", []))
+    bio_h = f'<section class="xsec"><h2>About {e(b["author"])}</h2>{bio}<p class="note">From the short biography in this edition.</p></section>' if bio else ""
+    smp = x.get("sample")
+    if smp:
+        items = "".join(f"<p>{e(i)}</p>" for i in smp["items"])
+        what = "chapter notes" if smp["kind"] == "notes" else "closing essay"
+        sample_h = (f'<section class="xsec sample"><h2>A look inside: the {what}</h2>'
+                    f'<p class="kicker">{e(smp["label"])}</p><div class="excerpt">{items}</div></section>')
+    else:
+        sample_h = ""
+    qs = x.get("questions", [])
+    q_h = (f'<section class="xsec"><h2>Questions for discussion</h2><p class="kicker">A few of the questions in this edition</p>'
+           f'<ol class="qs">{"".join(f"<li>{e(q)}</li>" for q in qs)}</ol></section>') if qs else ""
     body = f"""
 <p class="crumbs"><a href="/catalog/">Classics Reimagined</a></p>
 <article class="book">
@@ -414,17 +462,15 @@ for b in books:
     <p class="kicker">{e(site['series'])}</p>
     <h1>{e(b['title'])}</h1>
     <p class="by">By {e(b['author'])} (first published {e(b['first_published'])}), adapted by {e(site['site_name'])}</p>
-    <p>{e(b['blurb'])}</p>
     <h2>Buy on Amazon</h2>
-    <p class="buy">
-      <a class="btn" href="{amazon(b['ebook'])}">Kindle eBook</a>
-      <a class="btn" href="{amazon(b['paperback'])}">Paperback</a>
-      <a class="btn" href="{amazon(b['hardcover'])}">Hardcover</a>
-    </p>
-    <h2>In this edition</h2>
-    <ul class="features">{''.join(f'<li>{e(x)}</li>' for x in site['edition_features'])}</ul>
+    {buy_buttons(b)}
+    {about}
   </div>
 </article>
+{bio_h}
+{sample_h}
+{q_h}
+<section class="xsec"><h2>Get your copy</h2>{buy_buttons(b)}</section>
 {classics_signup('Hear about the next one')}
 <section>
   <h2>{e(more_h)}</h2>
@@ -432,7 +478,7 @@ for b in books:
 </section>
 """
     write(f"books/{b['slug']}/index.html",
-          page(b["title"], body, desc=f"{b['title']} by {b['author']}, complete in modern English. {b['blurb']}", path=f"books/{b['slug']}/"))
+          page(b["title"], body, desc=f"{b['title']} by {b['author']}, in modern English with notes, an author biography and discussion questions. {b['blurb']}", path=f"books/{b['slug']}/"))
 
 # Newsletter
 news = f"""<h1>Release-Day Emails</h1>

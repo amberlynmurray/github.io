@@ -164,3 +164,11 @@ h3 { font-size: 1.25rem; margin: 0 0 .4rem; }
   .hero-img { height: 180px; }
   h1 { font-size: 2.1rem; }
 }
+
+/* Classics book pages: bio, sample notes, questions */
+.xsec { border-top: 1px solid #d8cdb8; margin-top: 2rem; padding-top: 1.2rem; }
+.xsec .note { font-size: .9rem; color: #5c5346; font-style: italic; }
+.sample .excerpt { background: var(--parch); border-left: 4px solid var(--brass); padding: .8rem 1.1rem; }
+.sample .excerpt p { margin: .5rem 0; }
+.qs li { margin-bottom: .6rem; }
+.disclose { font-size: .85rem; color: #5c5346; margin-top: .3rem; }

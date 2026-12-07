@@ -193,7 +193,7 @@ def page(title, body, desc=None, path="", side=True, hero=None, wide=False):
 {layout}
 <footer class="foot"><div class="inner">
   <p>Copyright {YEAR} Amberlyn Murray. Contact: <a href="mailto:{site['contact_email']}">{site['contact_email']}</a></p>
-  <p class="small">Books are sold on Amazon. Prices and availability are set by Amazon. Historical photos are credited where they appear and on the <a href="/photo-credits/">photo credits</a> page.</p>
+  <p class="small">Books are sold on Amazon. Prices and availability are set by Amazon. Historical photos are credited where they appear and on the <a href="/photo-credits/">photo credits</a> page. <a href="/privacy/">Privacy</a></p>
 </div></footer>
 </body>
 </html>
@@ -494,7 +494,7 @@ news = f"""<h1>Release-Day Emails</h1>
 <p>Sign up and you'll get one email on the day each new Father Pell book comes out, with a link to the book and a short note about the history behind it. Two books a month are planned through September 2028.</p>
 <p>A free Father Pell story for subscribers is in the works. You'll hear about it here first.</p>
 {signup_form(PELL_FORM, "Sign me up", "news-email")}
-<p class="small">After you sign up, check your inbox for a confirmation email and click the link in it. Your address is used only for these emails. It is never sold or shared, and every email has an unsubscribe link.</p>
+<p class="small">After you sign up, check your inbox for a confirmation email and click the link in it. Your address is used only for these emails. It is never sold or shared, and every email has an unsubscribe link. See the <a href="/privacy/">privacy page</a>.</p>
 <h2>Prefer the classics?</h2>
 <p>Classics Reimagined has its own list, with one email when a new title comes out.</p>
 {signup_form(CLASSICS_FORM, "Classics emails", "news-classics")}"""
@@ -522,6 +522,22 @@ about = f"""<h1>About Amberlyn Murray</h1>
 <ul class="features">{''.join(f'<li>{e(x)}</li>' for x in site['edition_features'])}</ul>
 <p>Questions or corrections: <a href="mailto:{site['contact_email']}">{site['contact_email']}</a></p>"""
 write("about/index.html", page("About", about, path="about/")); built.append("about/")
+
+# Privacy
+privacy = f"""<h1>Privacy</h1>
+<p class="small">Last updated December 6, 2026</p>
+<p>This page explains what this site collects and what happens to it.</p>
+<h2>Email signups</h2>
+<p>If you sign up for release-day emails, your email address goes to Kit, the email service that sends them. It is used only for those emails. It is never sold or shared. Every email has an unsubscribe link, and you can also ask to be removed by writing to <a href="mailto:{site['contact_email']}">{site['contact_email']}</a>.</p>
+<h2>Site statistics</h2>
+<p>This site uses Google Analytics to count visits and see which pages people read. Google Analytics sets cookies and receives information such as the pages you view, how you reached the site, your browser and device type, and your approximate location based on your IP address. The reports show totals, not names. Google handles this data under its own <a href="https://policies.google.com/privacy">privacy policy</a>. You can block it with your browser's cookie settings or with Google's <a href="https://tools.google.com/dlpage/gaoptout">opt-out browser add-on</a>.</p>
+<h2>Amazon links</h2>
+<p>Book links go to Amazon. As an Amazon Associate I earn from qualifying purchases. Amazon may set its own cookies when you follow those links, under Amazon's privacy notice.</p>
+<h2>Fonts</h2>
+<p>The site's fonts load from Google Fonts, so your browser connects to Google's servers to fetch them.</p>
+<h2>Questions</h2>
+<p>Write to <a href="mailto:{site['contact_email']}">{site['contact_email']}</a>.</p>"""
+write("privacy/index.html", page("Privacy", privacy, desc="What amberlynmurray.com collects and how it is used.", path="privacy/", side=False)); built.append("privacy/")
 
 # Photo credits
 cr = "".join(f'<li><img src="/assets/img/history/{s}.jpg" alt="" loading="lazy"><span><strong>{e(p["title"])}</strong>'

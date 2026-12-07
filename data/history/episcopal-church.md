@@ -9,7 +9,7 @@ Father Ambrose Pell is an Anglo-Catholic priest of the Episcopal Church, the Ame
 
 In Father Pell's lifetime the church's legal name was the Protestant Episcopal Church in the United States of America, and many of its members disliked half of it. One wing of the church stressed its Protestant inheritance. Another wing, the Anglo-Catholics, stressed its descent from the ancient catholic church and kept practices that had faded after the Reformation: daily Mass, sacramental confession, vestments, incense and devotion to the saints. Their movement grew from the Oxford Movement in England, which began in 1833. Most Episcopalians stood somewhere between the two wings. At General Convention after General Convention, proposals to drop "Protestant" from the name came up and failed.
 
-Anglo-Catholics trained their priests at seminaries like Nashotah House in Wisconsin, founded in 1842. In the 1920s they gathered for annual Catholic Congresses. The second met in Milwaukee in 1926, and the third met in Albany, where the bishops who attended heard high Mass in the cathedral.
+Anglo-Catholics trained their priests at seminaries like Nashotah House in Wisconsin, founded in 1842. In the 1920s they gathered for annual Catholic Congresses. The second met in Milwaukee in 1926, and the third met in Albany in 1927, where the bishops who attended heard high Mass in All Saints' Cathedral.
 
 [[fig:nashotah-house|Nashotah House, the Anglo-Catholic seminary in Wisconsin, founded in 1842.]]
 
@@ -48,7 +48,7 @@ Across the diocese, the Depression and then the war held growth to a crawl from 
 
 ## The church in wartime
 
-Episcopal priests from the diocese served as chaplains in both world wars. In 1942 the government removed Japanese Americans from the West Coast, holding families from the Seattle area at the Puyallup fairgrounds, called Camp Harmony, before sending them inland. The diocese had sponsored congregations among Japanese Americans. Two of their clergy, the Rev. Joseph Kitagawa and the Rev. Gennosuke Shoji, and Deaconess Margaret Peppers moved to the Minidoka camp in Idaho to serve the families held there.
+Episcopal priests from the diocese served as chaplains in both world wars. In 1942 the government removed Japanese Americans from the West Coast, holding families from the Seattle area at the Puyallup fairgrounds, called Camp Harmony, before sending them inland. The diocese had sponsored congregations among Japanese Americans. The Rev. Joseph Kitagawa served as the Episcopal priest at Minidoka, in Idaho. Deaconess Margaret Peppers, who had worked with Japanese American Episcopal congregations in the Seattle area before the war, drove in each day from the town of Jerome to keep up the women's guild and religious education.
 
 ## The island congregations
 
@@ -77,3 +77,5 @@ The Rev. John William Dickson was vicar of Emmanuel from 1895 to 1904, and he li
 - ["Religion: Anglo-Catholic Congress," Time](https://time.com/archive/6661609/religion-anglo-catholic-congress)
 - [The History of Emmanuel Episcopal Church, Orcas Island](https://orcasepiscopal.org/emmanuel_history/)
 - [Emmanuel Episcopal Church (Eastsound, Washington), Wikipedia](https://en.wikipedia.org/wiki/Emmanuel_Episcopal_Church_(Eastsound,_Washington))
+- [Densho Digital Repository, "Peace activist and internees" (Father Joe Kitagawa at Minidoka)](https://ddr.densho.org/ddr-densho-13-45/)
+- [University of Washington News, "In search of stories: detective work leads generalist to internment volunteer" (2002)](https://www.washington.edu/news/2002/01/24/in-search-of-storiesdetective-work-leads-generalist-to-internment-volunteer/)

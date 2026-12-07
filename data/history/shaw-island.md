@@ -11,7 +11,7 @@ Shaw Island covers about 7.7 square miles between Orcas and Lopez, and it is the
 
 Shaw lies within the homeland of the Lummi Nation. The Lummi name for the island is Sq'emenen. Coast Salish fishermen worked the channels around Shaw for thousands of years, and the reef net, a net hung between two anchored canoes to catch salmon running through the kelp beds, was their invention. Commercial fishermen later borrowed the method, and islanders still fish reef nets near Shaw. In 2015 a bay on the island's south shore, long known by a name now treated as a slur, became Reef Net Bay after the Shaw Island Historical Society proposed it.
 
-The United States claimed the islands through the Treaty of Point Elliott in 1855, though the Lummi kept fishing rights. The Wilkes Expedition of 1841 named the island for Captain John D. Shaw, a naval officer who served in the War of 1812 and fought at Algiers in 1815. Ownership of the whole archipelago stayed in dispute with Britain until 1872. The <a href="/history/san-juan-islands/">San Juan Islands page</a> tells that story.
+In the Treaty of Point Elliott, signed January 22, 1855, the Lummi and other Puget Sound tribes ceded their lands to the United States, including the islands east of Haro Strait. They kept the right to fish at their usual and accustomed places. The Wilkes Expedition of 1841 named the island for Captain John D. Shaw, a naval officer who served in the War of 1812 and fought at Algiers in 1815. Ownership of the whole archipelago stayed in dispute with Britain until 1872. The <a href="/history/san-juan-islands/">San Juan Islands page</a> tells that story.
 
 ## The first families
 
@@ -23,7 +23,7 @@ They farmed, kept orchards, raised sheep and chickens, and fished. Homestead pap
 
 ## The Little Red Schoolhouse
 
-The island's one-room school stands at the crossroads in the middle of Shaw. The school district gives its building date as 1891, and it has held classes ever since, which makes it the longest-running school in Washington. In Father Pell's time the schoolhouse also served as the island's meeting hall and, for visiting clergy, its church. It was listed on the National Register of Historic Places in 1973. A second room was added much later.
+The island's one-room school stands at the crossroads in the middle of Shaw. The school district gives its building date as 1891, and it has held classes ever since, which makes it the longest-running school in Washington. Besides classes, the schoolhouse hosted the island's civic meetings and religious services, according to its National Register nomination. It was listed on the National Register of Historic Places in 1973. A second room was added much later.
 
 [[fig:shaw-schoolhouse|The Little Red Schoolhouse, still in use.]]
 [[fig:shaw-old-school|The island's first school building, near today's county park.]]
@@ -71,3 +71,6 @@ Harney Channel, the water between Shaw and Orcas where the ferry runs, was renam
 - [Kit Oldham, "San Juan County: Thumbnail History," HistoryLink Essay 7505](https://www.historylink.org/file/7505)
 - [The History of Emmanuel Episcopal Church, Orcas Island](https://orcasepiscopal.org/emmanuel_history/)
 - [Shaw Island tobacco and the Glossop farm, Shaw Island Gatehouse archive](https://shawislandgatehouse.blogspot.com/p/blog-page_18.html)
+- [Treaty of Point Elliott, 1855, Washington Governor's Office of Indian Affairs](https://goia.wa.gov/tribal-government/treaty-point-elliott-1855)
+- [HistoryLink, "Treaty of Point Elliott, 1855"](https://www.historylink.org/file/2629)
+- [Little Red Schoolhouse, National Register nomination form (1971)](https://npgallery.nps.gov/GetAsset/ce29d3ac-de34-486c-a428-bc8909b1ebf3)

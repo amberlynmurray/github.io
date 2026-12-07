@@ -13,7 +13,7 @@ From the 1850s through the 1920s, small steamers carried people, mail and freigh
 
 ## The Puget Sound Navigation Company
 
-Charles E. Peabody founded the Puget Sound Navigation Company in 1898. It was incorporated in September 1900 with listed assets of $50,000. In 1903 it merged with Joshua Green's La Conner Trading and Transportation Company, and Green became president. Its ships flew a house flag with a black ball on it, and the public knew the company by that flag as the Black Ball Line.
+Charles E. Peabody founded the Puget Sound Navigation Company in 1898. It was incorporated in September 1900 with listed assets of $50,000. In 1903 it merged with Joshua Green's La Conner Trading and Transportation Company, and Green became president. Under Green the company flew a house flag designed by his wife: a red star on a white diamond on a blue field.
 
 [[fig:psn-brochure-1909|A Puget Sound Navigation Company brochure, about 1909.]]
 
@@ -35,9 +35,9 @@ The ferry in Father Pell's stories is the Rosario. The company built her in 1923
 
 ## Black Ball's monopoly
 
-Alexander Marshall Peabody, the founder's son, became president and general manager in 1929. At that time the company ran 17 routes with 25 vessels, and he restored the black ball flag, which had been set aside under Green.
+Alexander Marshall Peabody, the founder's son, became president and general manager in 1928. At that time the company ran 17 routes with 25 vessels. He brought back the old family flag, a single black ball on red, and the company became known as the Black Ball Line.
 
-A 33-day strike in 1935 stopped every ferry on Puget Sound. The Kitsap County Transportation Company, Black Ball's only real rival, did not survive it, and Peabody took over its routes by assuming $140,000 of its debts. From then on Black Ball had what historians call a virtual monopoly on cross-Sound ferries.
+A 33-day strike in late 1935 shut down five ferry companies but not Black Ball. The Kitsap County Transportation Company, Black Ball's only real rival, did not survive it, and Peabody took over its routes by assuming $140,000 of its debts. From then on Black Ball had what historians call a virtual monopoly on cross-Sound ferries.
 
 In 1935 the company also put the Kalakala into service, a rebuilt ferry wrapped in a streamlined silver hull that looked like nothing else on the water. She became one of the best-known sights in Seattle.
 
@@ -70,3 +70,7 @@ Islanders found one more way off the rock after the war. Bob Schoen began commut
 - ["Early ferries: from where to where with what," The Orcasonian](https://theorcasonian.com/early-ferries-from-where-to-where-with-what-3)
 - [Washington State Ferries photograph collection finding aid, Archives West](https://archiveswest.orbiscascade.org/ark:/80444/xv94531)
 - [Steamer Rosalie, Saltwater People Historical Society](https://saltwaterpeoplehistoricalsociety.blogspot.com/search/label/ROSALIE?m=0)
+- [HistoryLink, "Ferry Kalakala starts daily service between Seattle and Bremerton on July 3, 1935"](https://historylink.org/file/5261)
+- [Washington State Ferries, Wikipedia](https://en.wikipedia.org/wiki/Washington_State_Ferries)
+- [Puget Sound Maritime Historical Society, house flag record PS659.1](https://pugetmaritime.pastperfectonline.com/webobject/77F92533-23DD-4B0F-81ED-532846331065)
+- [Black Ball Ferry Line, "Black Ball History" (PDF)](https://cohoferry.com/img/Black-Ball-History.pdf)

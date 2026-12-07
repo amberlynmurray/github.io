@@ -18,11 +18,13 @@ Every Father Pell book closes with an Author's Note that sorts the record from t
 
 - The House of Fabergé made fifty imperial Easter eggs for Alexander III and Nicholas II between 1885 and 1916. Forty-four are known to survive. One of the six missing eggs is the Alexander III Commemorative Egg of 1909, and it has never been found.
 - The Soviet government sold Romanov treasures abroad in the 1920s and 1930s. Armand Hammer sold Russian imperial objects through American department stores beginning in late 1932, and his New York sale opened at Lord & Taylor in January 1933.
-- Harbin, in Manchuria, held a large Russian emigre community. Japan seized Manchuria in 1931, and in August 1933 Semyon Kaspe, son of a Harbin jeweler, was kidnapped there.
+- Harbin, in Manchuria, held a large Russian emigre community. Japan seized Manchuria in 1931, and in August 1933 Semyon Kaspe, son of a Harbin jeweler, was kidnapped there. He was murdered, and police found his body on December 3, 1933.
 - The Immigration Act of 1924 set the quotas that governed Russian emigres coming to the United States.
+- Admiral Stark's flotilla carried White Russian refugees out of Vladivostok in October 1922, and on July 1, 1923 the U.S. Army transport Merritt landed 526 of them at Angel Island in San Francisco Bay.
 - Shaw Island had about eighty-five people around 1940, no central electricity until 1951, a cooperative telephone line, a store and post office at the landing run by the Fowler family, and ferry service from about 1930.
 - Washington repealed its own liquor laws in November 1932. National Prohibition ended on December 5, 1933.
 - Bishop S. Arthur Huston led the Diocese of Olympia from 1925 to 1947. He appears only in letters.
+- Harney Channel, between Shaw and Orcas, was renamed Cayou Channel in 2022. The book uses the name Father Pell knew.
 
 **Invented:** the Kasatkin family, the murder, every character who comes to Shaw in the book, the egg's journey to Harbin, the relief committee and its officers, the county inquest, and the island's switchboard operator.
 

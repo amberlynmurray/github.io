@@ -302,7 +302,7 @@ for b in pell:
                + '</p><p class="small">The Kindle edition is enrolled in Kindle Unlimited.</p>')
     else:
         buy = f'<p class="release">On sale {e(b["release_label"])} in Kindle, paperback and hardcover. <a href="/newsletter/">Get an email on release day.</a></p>'
-    nxt = f'<h2>Coming next</h2><p>{e(b["coming_next"])}</p>' if b.get("coming_next") else ""
+    nxt = f'<h2>Coming next</h2><p>{e(b["coming_next"])}</p>' if b.get("coming_next") and b.get("live") else ""
     body = f"""<p class="crumbs"><a href="/father-pell/">The Father Pell Mysteries</a></p>
 <article class="book">
   <div class="b-cover">{pell_cover(b, 'large')}</div>

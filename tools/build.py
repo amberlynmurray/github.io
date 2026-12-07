@@ -142,6 +142,14 @@ def sidebar():
 </aside>"""
 
 
+
+def ga_tag():
+    gid = site.get("ga_measurement_id")
+    if not gid:
+        return ""
+    return (f'<script async src="https://www.googletagmanager.com/gtag/js?id={gid}"></script>\n'
+            f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','{gid}');</script>")
+
 def page(title, body, desc=None, path="", side=True, hero=None, wide=False):
     full = f"{title} | {site['site_name']}" if title != site["site_name"] else f"{site['site_name']} | Author of The Father Pell Mysteries"
     d = e(desc or site["tagline"])
@@ -157,6 +165,7 @@ def page(title, body, desc=None, path="", side=True, hero=None, wide=False):
 <html lang="en">
 <head>
 <meta charset="utf-8">
+{ga_tag()}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(full)}</title>
 <meta name="description" content="{d}">

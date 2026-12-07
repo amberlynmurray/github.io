@@ -55,5 +55,11 @@
    "blurb": "In a future where the word \"I\" has been forgotten, a street sweeper named Equality 7-2521 finds a tunnel from an older age and rediscovers electric light."},
   {"slug": "at-the-mountains-of-madness", "title": "At the Mountains of Madness", "author": "H. P. Lovecraft", "first_published": "1936", "published": "2026-11-21",
    "ebook": "B0HSKWD1BS", "paperback": "B0HSKDKV14", "hardcover": "B0HSKTWBTW",
-   "blurb": "A university expedition to Antarctica finds the frozen remains of an ancient race, and two survivors fly over a vast stone city hidden behind the highest mountains on Earth."}
+   "blurb": "A university expedition to Antarctica finds the frozen remains of an ancient race, and two survivors fly over a vast stone city hidden behind the highest mountains on Earth."},
+  {"slug": "the-murder-at-the-vicarage", "title": "The Murder at the Vicarage", "author": "Agatha Christie", "first_published": "1930", "published": "2026-11-25",
+   "ebook": "B0GX2WLP39", "paperback": "B0HSVYLMGD", "hardcover": "B0HSXT426S",
+   "blurb": "A churchwarden nobody likes is found shot dead in the vicar’s study."},
+  {"slug": "the-case-of-charles-dexter-ward", "title": "The Case of Charles Dexter Ward", "author": "H. P. Lovecraft", "first_published": "1941", "published": "2026-12-05",
+   "ebook": "B0HV12CQSH", "paperback": "B0HV18MZGK", "hardcover": "B0HV17MV2X",
+   "blurb": "Charles Dexter Ward has escaped from a private hospital near Providence, Rhode Island."}
 ]

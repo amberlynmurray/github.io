@@ -64,5 +64,14 @@
    "blurb": "Charles Dexter Ward has escaped from a private hospital near Providence, Rhode Island."},
   {"slug": "the-shadow-over-innsmouth", "title": "The Shadow over Innsmouth", "author": "H. P. Lovecraft", "first_published": "1936", "published": "2026-11-29",
    "ebook": "B0HN1V4L7R", "paperback": "B0HT7TQZS1", "hardcover": "B0HT7R865W",
-   "blurb": "A young man celebrating his coming of age sets out to tour New England by train, trolley and bus, hunting for old buildings and his mother's family records."}
+   "blurb": "A young man celebrating his coming of age sets out to tour New England by train, trolley and bus, hunting for old buildings and his mother's family records."},
+  {"slug": "the-innocence-of-father-brown", "title": "The Innocence of Father Brown", "author": "G. K. Chesterton", "first_published": "1911", "published": "2026-12-13",
+   "ebook": "B0HVWTWXTL", "paperback": "B0HVX8CZ41", "hardcover": "B0HVY4YH96",
+   "blurb": "He is short, round-faced and forever dropping his umbrella. Nobody suspects him of anything, least of all of being clever."},
+  {"slug": "swallows-and-amazons", "title": "Swallows and Amazons", "author": "Arthur Ransome", "first_published": "1930", "published": "2026-12-13",
+   "ebook": "B0HVX1CNC5", "paperback": "B0HVWZBRJH", "hardcover": "B0HVXVMSMW",
+   "blurb": "John, Susan, Titty and Roger Walker are staying at a farm beside a great lake, and for ten days they have watched a wooded island across the water."},
+  {"slug": "as-i-lay-dying", "title": "As I Lay Dying", "author": "William Faulkner", "first_published": "1930", "published": "2026-11-29",
+   "ebook": "B0HCF7FHQX", "paperback": "B0HTFWMSPR", "hardcover": "B0HTG9XMKM",
+   "blurb": "Addie Bundren is dying in the Mississippi summer heat."}
 ]

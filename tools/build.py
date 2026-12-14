@@ -434,9 +434,9 @@ def md_block(text):
 
 def buy_buttons(b):
     rel = ' rel="sponsored noopener"' if TAG else ' rel="noopener"'
-    return (f'<p class="buy"><a class="btn"{rel} href="{amazon(b["ebook"])}">Kindle eBook</a> '
-            f'<a class="btn"{rel} href="{amazon(b["paperback"])}">Paperback</a> '
-            f'<a class="btn"{rel} href="{amazon(b["hardcover"])}">Hardcover</a></p>{DISCLOSE}')
+    fmts = [("ebook", "Kindle eBook"), ("paperback", "Paperback"), ("hardcover", "Hardcover")]
+    btns = " ".join(f'<a class="btn"{rel} href="{amazon(b[k])}">{lab}</a>' for k, lab in fmts if b.get(k))
+    return f'<p class="buy">{btns}</p>{DISCLOSE}'
 
 
 for b in books:

@@ -393,7 +393,7 @@ cards = "".join(f'<div class="cwrap" data-author="{e(b["author"])}">{card(b)}</d
 catalog = f"""
 <h1>Classics Reimagined</h1>
 <p>{e(site['tagline'])}</p>
-<p>{len(books)} titles, newest first. Every title is available as a Kindle eBook, paperback and hardcover.</p>
+<p>{len(books)} titles, newest first. Most titles are available as a Kindle eBook, paperback and hardcover.</p>
 <p><label for="af">Author:</label>
 <select id="af"><option value="">All authors</option>{opts}</select></p>
 <div class="grid">{cards}</div>
